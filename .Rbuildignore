@@ -1,0 +1,12 @@
+^\.git$
+^\.github$
+^\.gitignore$
+^README\.md$
+^LICENSE\.md$
+^.*\.Rproj$
+^\.Rproj\.user$
+^data-raw$
+^cran-comments\.md$
+^CRAN-SUBMISSION$
+^_pkgdown\.yml$
+^docs$
